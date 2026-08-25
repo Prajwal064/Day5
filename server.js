@@ -3,7 +3,7 @@ const mongoose = require ("mongoose")
 
 
 function connectDb(){
-    mongoose.connect("mongodb+srv://prajwal:1z7yxXcKMMmAzHZG@cluster0.johdfnm.mongodb.net/Day5")
+    mongoose.connect("mongodb+srv://prajwal:Pk9pAkgpfQlnU3Vs@cluster0.johdfnm.mongodb.net/Day5")
         .then(()=>{
             console.log("connected to database")
         })
